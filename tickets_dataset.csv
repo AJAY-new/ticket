@@ -1,0 +1,175 @@
+subject,body,category
+Salary revision query,I'd like to request a shift change from night to day shift.,HR
+Unexpected auto-renewal charge,Please issue a GST-compliant invoice for our company's records.,Billing
+Internal transfer request,How do I update my bank account details for salary credit?,HR
+Onboarding documents,How soon after joining am I eligible for health insurance coverage?,HR
+Update payment method,Can I get a receipt for last month's payment for my expense report?,Billing
+Wrong amount charged,"I haven't received my invoice for March, can you resend it?",Billing
+Leave balance query,Can HR clarify the dress code policy for client-facing roles?,HR
+Server appears down,Our integration is getting a 500 error from the API since this morning.,Technical
+Late fee dispute,Can you explain why I was billed $25 when my plan should only cost $15?,Billing
+Media inquiry,I'm a journalist and would like to schedule an interview about your product.,General
+Password reset broken,Some of my dashboard widgets have disappeared since yesterday.,Technical
+Health insurance query,Could you send me a copy of the employee handbook?,HR
+Product roadmap question,"Just curious, what tech stack does your platform run on?",General
+App unresponsive,The calendar sync feature hasn't pulled new events in three days.,Technical
+Server appears down,The chart on the analytics page is rendering completely broken data.,Technical
+Duplicate transaction,I see the same transaction charged to my card twice this morning.,Billing
+File upload fails,My saved filters keep resetting every time I reload the page.,Technical
+Update payment method,My discount coupon didn't apply at checkout and I paid full price.,Billing
+Page not loading,The mobile app shows outdated data that doesn't match the web version.,Technical
+Blank screen after update,I keep getting redirected back to the login page even with correct credentials.,Technical
+Health insurance query,How do I add a family member to my company health insurance?,HR
+Background verification pending,What is the notice period for submitting my resignation?,HR
+How to use a feature,Can you point me to your data privacy and retention policy?,General
+Notifications not working,I'm not receiving the OTP code needed to log in.,Technical
+Salary revision query,"I haven't received my payslip for last quarter, can someone share it?",HR
+Vendor inquiry,Just wanted to say your support team has been amazing lately.,General
+Work from home policy,What's the process to nominate a beneficiary for my provident fund?,HR
+How to use a feature,Do you offer an affiliate program for content creators?,General
+Resignation process,How do I apply for a compensatory off after working the weekend?,HR
+Unexpected auto-renewal charge,Is sales tax included in the listed subscription price or added separately?,Billing
+Bug in report generation,The chat widget on our site stopped loading after your last deploy.,Technical
+Leave balance query,I'd like to apply for a few days of sick leave starting Monday.,HR
+Work from home policy,What's the procedure to raise a formal grievance with HR?,HR
+Refund request,"I haven't received my invoice for last quarter, can you resend it?",Billing
+Accessibility features question,Do you support single sign-on for enterprise authentication?,General
+Update payment method,My free trial converted to a paid subscription without any warning email.,Billing
+General feedback,We'd like to explore a co-marketing opportunity with your brand.,General
+Product roadmap question,Does the app support screen readers or other accessibility features?,General
+Trial converted to paid unexpectedly,I was charged in USD but the pricing page clearly showed INR.,Billing
+Page not loading,The export to CSV button does nothing when I click it.,Technical
+Wrong amount charged,"I was charged twice for my subscription last quarter, please refund the extra charge.",Billing
+Password reset broken,"Getting timeout errors on every request, is the service down?",Technical
+Lost employee ID card,"I haven't received my payslip for March, can someone share it?",HR
+Wrong amount charged,I need an itemized statement of all charges made to my account this year.,Billing
+Leave application,What documents do I need to submit for reimbursement of travel expenses?,HR
+Billing cycle question,My payment failed but the amount is still showing as deducted from my bank.,Billing
+App running very slowly,Two-factor authentication codes are being rejected as invalid.,Technical
+Tax invoice missing,"The invoice PDF you sent doesn't include the tax breakdown, can you resend it?",Billing
+Search feature broken,The app crashes every time I try to log in since the latest update.,Technical
+Exit interview schedule,When does the next performance appraisal cycle begin?,HR
+Payslip request,"I haven't received my payslip for last month, can someone share it?",HR
+Duplicate transaction,Can I split my payment across two different cards for this invoice?,Billing
+Media inquiry,Are webinars or training sessions available for new users?,General
+Dashboard widgets missing,After the recent update the screen just stays blank on launch.,Technical
+Search feature broken,The password reset link in the email leads to a 404 page.,Technical
+Invoice not received,The renewal price is higher than what I originally signed up for.,Billing
+Duplicate transaction,I upgraded my plan last week but I haven't been charged the new rate yet.,Billing
+Coupon code not applied,I want to cancel my plan and get a prorated refund for the days I haven't used.,Billing
+Notifications not working,I can't drag and drop items in the kanban board anymore.,Technical
+Wrong amount charged,Can you confirm if seat-based pricing applies to our team's current plan?,Billing
+Documentation request,Could someone give our team a live product demo this week?,General
+File upload fails,"The dashboard just shows a blank white screen, nothing loads at all.",Technical
+Unexpected auto-renewal charge,"I was charged twice for my subscription the previous billing cycle, please refund the extra charge.",Billing
+Export feature not working,Data isn't syncing between the desktop and mobile versions anymore.,Technical
+Stuck in login loop,The PDF export comes out completely blank with no content.,Technical
+Late fee dispute,The amount on my bank statement doesn't match what your pricing page shows.,Billing
+Feature suggestion,Can you share your company's logo and brand guidelines for a mention?,General
+Export feature not working,The mobile app keeps freezing mid-scroll and I have to restart it.,Technical
+Payment failed,I paid via PayPal but the transaction is still marked as pending on my end.,Billing
+How to use a feature,Is your product currently available for customers outside the US?,General
+Bug in report generation,The desktop client won't launch after installing the latest version.,Technical
+App crashes on login,The generated report has missing charts and broken formatting.,Technical
+Leave application,What's the reimbursement limit for internet and phone bills?,HR
+Invoice not received,My company needs a consolidated invoice for all our team seats this quarter.,Billing
+Settings not saving,The search bar returns no results for things I know exist.,Technical
+Compliment for support team,Can I get a case study or reference customer for enterprise sales?,General
+Miscellaneous question,I'd like to know more about your company's sustainability practices.,General
+Media inquiry,What industries do most of your current customers come from?,General
+Coupon code not applied,I was auto-renewed even though I cancelled my subscription last week.,Billing
+Duplicate transaction,"I was charged twice for my subscription last month, please refund the extra charge.",Billing
+Compliment for support team,How do I get in touch with your investor relations team?,General
+App running very slowly,Clicking 'save' throws a generic error with no useful message.,Technical
+App crashes on login,I'm getting a certificate error whenever I try to open the web app.,Technical
+Compliment for support team,Are you currently hiring for any remote engineering roles?,General
+Question about data privacy,Could you point me toward your press kit for a news article?,General
+Onboarding documents,"I haven't received my payslip for the previous billing cycle, can someone share it?",HR
+Stuck in login loop,The bulk import tool errors out halfway through every time.,Technical
+Request for a product demo,What's the best way to give feedback on a new feature idea?,General
+Export feature not working,The app force-closes as soon as I try to open the reports tab.,Technical
+Payslip request,Can you schedule my exit interview before my last working day?,HR
+Payment failed,There's a late fee on my account but I paid well before the due date.,Billing
+Leave balance query,Can you tell me how many paid leave days I have remaining this year?,HR
+Product roadmap question,Can you explain how the analytics dashboard is supposed to work?,General
+Background verification pending,How many casual leaves am I allowed to carry forward to next year?,HR
+Company information,Are there any student or nonprofit discounts available?,General
+Data not syncing,The app logs me out automatically every few minutes for no reason.,Technical
+Background verification pending,Is paternity leave available and how many days does it cover?,HR
+Leave application,I'd like to know the eligibility criteria for the annual bonus.,HR
+Settings not saving,Video playback keeps buffering even on a fast internet connection.,Technical
+Blank screen after update,The API is returning a 401 unauthorized error even with a valid token.,Technical
+Health insurance query,Can you confirm my official joining date on record?,HR
+Duplicate transaction,Why was my account charged before the trial period even ended?,Billing
+Coupon code not applied,How do I download past invoices for tax filing purposes?,Billing
+Leave balance query,"I lost my employee ID card, how do I get a replacement?",HR
+Lost employee ID card,I want to request an internal transfer to a different team.,HR
+Unexpected auto-renewal charge,I cancelled weeks ago but I'm still being billed every month.,Billing
+Miscellaneous question,Where can I find the developer API documentation?,General
+Unexpected auto-renewal charge,My card keeps getting declined even though there's enough balance.,Billing
+Request for a product demo,Can I white-label your product for my own customers?,General
+Product roadmap question,What certifications or compliance standards does your platform meet?,General
+Unexpected auto-renewal charge,My refund was approved but I haven't seen the money back in my account yet.,Billing
+General product question,Is there a public roadmap showing what features are coming next?,General
+Coupon code not applied,I need to update the credit card on file before my next billing date.,Billing
+Referral bonus status,Can you confirm the eligibility criteria for the work-from-anywhere policy?,HR
+Tax invoice missing,Can you explain why I was billed $49 when my plan should only cost $29?,Billing
+Update payment method,Is there a way to switch my billing from monthly to yearly and save money?,Billing
+Compensatory off request,"My background verification has been pending for weeks, who can I follow up with?",HR
+Notifications not working,Dark mode is causing half the text to become unreadable.,Technical
+Company information,We'd love to invite your team to speak at our upcoming conference.,General
+Leave application,Can I get a duplicate copy of my relieving letter from a previous employer?,HR
+Language support question,How does your product compare to some of your main competitors?,General
+Data not syncing,The Slack notifications stopped working after your last release.,Technical
+GST invoice needed,"I haven't received my invoice for this month, can you resend it?",Billing
+Dashboard widgets missing,Any changes I make in settings don't save and revert after refresh.,Technical
+Contact for enterprise sales,Is there a community forum where users discuss tips and tricks?,General
+Shift change request,I need to update my emergency contact information on file.,HR
+Health insurance query,How do I enroll in the company's group health checkup program?,HR
+Card declined at checkout,"There seems to be a billing error, I was charged for two accounts instead of one.",Billing
+Appraisal cycle timing,Is there a wellness or gym membership benefit included for employees?,HR
+API returning error,Your webhook stopped firing after we updated our endpoint URL.,Technical
+Late fee dispute,"I was charged twice for my subscription March, please refund the extra charge.",Billing
+GST invoice needed,Do you offer a refund policy if I'm not satisfied within the first 30 days?,Billing
+Health insurance query,"I haven't received my payslip for this month, can someone share it?",HR
+Feature suggestion,Who do I contact about enterprise pricing for a large team?,General
+Onboarding documents,What's the current policy on working from home each week?,HR
+Charged in wrong currency,"I was charged twice for my subscription this month, please refund the extra charge.",Billing
+Contact for enterprise sales,We're a vendor interested in listing our product on your marketplace.,General
+Export feature not working,Uploading a file larger than 5MB throws an error and just fails.,Technical
+Password reset broken,I stopped getting push notifications even though they're enabled.,Technical
+Duplicate transaction,What's the price difference between the monthly and annual billing plans?,Billing
+API returning error,The whole application has been extremely slow and laggy for two days now.,Technical
+Mobile app keeps freezing,None of the buttons on the settings page respond when I tap them.,Technical
+Coupon code not applied,"If I switch from the pro plan to basic mid-cycle, do I get a partial refund?",Billing
+Wrong amount charged,I need to change the billing contact email associated with our account.,Billing
+Accessibility features question,Is it possible to integrate your product with our internal tools?,General
+Accessibility features question,Do you support languages other than English in the app?,General
+Employee handbook copy,I want to know if unused leave gets encashed at the end of the year.,HR
+Shift change request,How do I initiate a partial PF withdrawal request?,HR
+Company information,"Overall a great experience, just a few small UI suggestions to share.",General
+Payslip request,"I referred a candidate last month, when will I get the referral bonus?",HR
+Compensatory off request,I need a letter confirming my employment for a visa application.,HR
+Leave application,When is the next salary revision expected to happen?,HR
+Documentation request,It would be great if you added a dark mode option to the app.,General
+Salary revision query,Who do I contact regarding a discrepancy in my tax deduction?,HR
+GST invoice needed,Can you explain why I was billed $99 when my plan should only cost $79?,Billing
+Coupon code not applied,Can you break down exactly what's included in the enterprise plan cost?,Billing
+Event invitation,Where is your company headquartered and what are your business hours?,General
+Charged in wrong currency,When does my billing cycle actually reset each month?,Billing
+Background verification pending,I need guidance on the process for extending my probation review.,HR
+Card declined at checkout,"My promo code expired before I could redeem it, can it be extended?",Billing
+Contact for enterprise sales,"We're interested in a potential partnership, who should I contact?",General
+Maternity leave policy,Can someone explain how the stock option vesting schedule works?,HR
+Search feature broken,"I can't attach images to a ticket, the upload just spins forever.",Technical
+GST invoice needed,I was charged a currency conversion fee I wasn't told about upfront.,Billing
+Wrong amount charged,I want to switch my payment method from card to bank transfer.,Billing
+Bug in report generation,The app freezes completely and I have to force close it.,Technical
+Leave balance query,I need help submitting my onboarding documents as a new hire.,HR
+Duplicate transaction,"I haven't received my invoice for the previous billing cycle, can you resend it?",Billing
+Question about data privacy,Is there a mobile app in addition to the web version?,General
+Duplicate transaction,Can you explain why I was billed $150 when my plan should only cost $120?,Billing
+Miscellaneous question,Do you have a referral program for existing customers?,General
+Request for a product demo,What's the typical onboarding timeline for a new enterprise customer?,General
+General product question,What are the main differences between the free and paid plans?,General
+Compensatory off request,Can you share the company's maternity leave policy document?,HR
